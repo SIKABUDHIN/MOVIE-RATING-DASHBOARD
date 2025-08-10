@@ -41,7 +41,8 @@ This project visualizes and analyzes data from the **IMDB Top 1000 Movies and TV
 
 - **Microsoft Power BI** – for dashboard creation   
 - **Excel/CSV** – dataset processing  
-- **Data Visualization** – charts, slicers, and KPIs  
+- **Data Visualization** – charts, slicers, and KPIs
+- **DAX** 
 
 ---
 
